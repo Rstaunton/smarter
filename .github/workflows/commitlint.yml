@@ -220,7 +220,7 @@ jobs:
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MODEL: ${{ vars.COMMITLINT_AI_MODEL || 'gemini-2.5-flash' }}
+          MODEL: ${{ vars.COMMITLINT_AI_MODEL || 'gemini-3.5-flash-lite' }}
           SYSTEM_PROMPT: >-
             You rewrite git commit messages in the Conventional Commits format:
             type(scope): description. The types are build, chore, ci, docs,
